@@ -1,0 +1,20 @@
+"make" depend && "make" _tests
+make[1]: Entering directory '/work/src/openssl-3.1.8'
+make[1]: Leaving directory '/work/src/openssl-3.1.8'
+make[1]: Entering directory '/work/src/openssl-3.1.8'
+"make" run_tests
+make[2]: Entering directory '/work/src/openssl-3.1.8'
+( SRCTOP=. \
+  BLDTOP=. \
+  PERL="perl" \
+  FIPSKEY="f4556650ac31d35461610bac4ed81b1a181b2d8a43ea2854cbae22ca74560813" \
+  EXE_EXT= \
+  perl ./test/run_tests.pl 02-test_lhash.t )
+Test 02-test_lhash.t found no match, skipping addition...
+00-prep_fipsmodule_cnf.t .. skipped: FIPS module config file only supported in a fips build
+Files=1, Tests=0,  4 wallclock secs ( 0.15 usr  0.05 sys +  2.80 cusr  0.42 csys =  3.42 CPU)
+Result: NOTESTS
+Files=0, Tests=0,  0 wallclock secs ( 0.00 usr +  0.00 sys =  0.00 CPU)
+Result: NOTESTS
+make[2]: Leaving directory '/work/src/openssl-3.1.8'
+make[1]: Leaving directory '/work/src/openssl-3.1.8'

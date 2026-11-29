@@ -1,0 +1,32 @@
+00-prep_fipsmodule_cnf.t .. skipped: FIPS module config file only supported in a fips build
+Files=1, Tests=0,  4 wallclock secs ( 0.13 usr  0.03 sys +  2.83 cusr  0.42 csys =  3.42 CPU)
+Result: NOTESTS
+
+        # INFO:  @ test/testutil/stanza.c:21
+        # Reading ../../test/recipes/04-test_params_conversion_data/native_types.txt
+        # INFO:  @ test/params_conversion_test.c:122
+        # Line 336: extra characters at end 'inf' for double
+        # INFO:  @ test/testutil/stanza.c:33
+        # Completed 0 tests with 0 errors and 0 skipped
+        # OPENSSL_TEST_RAND_ORDER=1795953426
+        not ok 1 - iteration 1
+# ------------------------------------------------------------------------------
+    # OPENSSL_TEST_RAND_ORDER=1795953426
+    not ok 1 - run_param_file_tests
+# ------------------------------------------------------------------------------
+../../util/wrap.pl ../../test/params_conversion_test ../../test/recipes/04-test_params_conversion_data/native_types.txt => 1
+not ok 1 - running params_conversion_test native_types.txt
+# ------------------------------------------------------------------------------
+#   Failed test 'running params_conversion_test native_types.txt'
+#   at test/recipes/04-test_params_conversion.t line 21.
+# Looks like you failed 1 test of 1.04-test_params_conversion.t .. 
+Dubious, test returned 1 (wstat 256, 0x100)
+Failed 1/1 subtests 
+
+Test Summary Report
+-------------------
+04-test_params_conversion.t (Wstat: 256 Tests: 1 Failed: 1)
+  Failed test:  1
+  Non-zero exit status: 1
+Files=1, Tests=1, 18 wallclock secs ( 0.05 usr  0.05 sys +  1.10 cusr  0.30 csys =  1.50 CPU)
+Result: FAIL

@@ -1,0 +1,83 @@
+00-prep_fipsmodule_cnf.t .. skipped: FIPS module config file only supported in a fips build
+Files=1, Tests=0,  4 wallclock secs ( 0.12 usr  0.05 sys +  2.85 cusr  0.42 csys =  3.43 CPU)
+Result: NOTESTS
+
+        # ERROR: (memory) 'buf == cmp' failed @ test/params_api_test.c:108
+        # --- buf
+        # +++ cmp
+        # 0000:-3065fae4ffffffff
+        # 0000:+3065fae481000000
+        #               ^^^^^^^^
+        # 
+        # OPENSSL_TEST_RAND_ORDER=1795953396
+        not ok 107 - iteration 9
+# ------------------------------------------------------------------------------
+        # ERROR: (memory) 'buf == cmp' failed @ test/params_api_test.c:108
+        # --- buf
+        # +++ cmp
+        # 0000:-d176011b00000000
+        # 0000:+d176011bcd000000
+        #               ^^      
+        # 
+        # OPENSSL_TEST_RAND_ORDER=1795953396
+        not ok 108 - iteration 10
+# ------------------------------------------------------------------------------
+        # ERROR: (memory) 'buf == cmp' failed @ test/params_api_test.c:108
+        # --- buf
+        # +++ cmp
+        # 0000:-59b21ae9ffffffff
+        # 0000:+59b21ae92ad84640
+        #               ^^^^^^^^
+        # 
+        # OPENSSL_TEST_RAND_ORDER=1795953396
+        not ok 109 - iteration 11
+# ------------------------------------------------------------------------------
+        # ERROR: (memory) 'buf == cmp' failed @ test/params_api_test.c:108
+        # --- buf
+        # +++ cmp
+        # 0000:-b4aebdb4ffffffff
+        # 0000:+b4aebdb4dd04b14c
+        #               ^^^^^^^^
+        # 
+        # OPENSSL_TEST_RAND_ORDER=1795953396
+        not ok 110 - iteration 12
+# ------------------------------------------------------------------------------
+        # ERROR: (memory) 'buf == cmp' failed @ test/params_api_test.c:108
+        # --- buf
+        # +++ cmp
+        # 0000:-61e87e3100000000
+        # 0000:+61e87e31e933833d
+        #               ^^^^^^^^
+        # 
+        # OPENSSL_TEST_RAND_ORDER=1795953396
+        not ok 111 - iteration 13
+# ------------------------------------------------------------------------------
+        # ERROR: (memory) 'buf == cmp' failed @ test/params_api_test.c:108
+        # --- buf
+        # +++ cmp
+        # 0000:-ee6e8bc3ffffffff
+        # 0000:+ee6e8bc3eccf37cc
+        #               ^^^^^^^^
+        # 
+        # OPENSSL_TEST_RAND_ORDER=1795953396
+        not ok 112 - iteration 14
+# ------------------------------------------------------------------------------
+    # OPENSSL_TEST_RAND_ORDER=1795953396
+    not ok 8 - test_param_time_t
+# ------------------------------------------------------------------------------
+../../util/wrap.pl ../../test/params_api_test => 1
+not ok 1 - running params_api_test
+# ------------------------------------------------------------------------------
+#   Failed test 'running params_api_test'
+#   at /work/src/openssl-3.1.8/util/perl/OpenSSL/Test/Simple.pm line 77.
+# Looks like you failed 1 test of 1.03-test_params_api.t .. 
+Dubious, test returned 1 (wstat 256, 0x100)
+Failed 1/1 subtests 
+
+Test Summary Report
+-------------------
+03-test_params_api.t (Wstat: 256 Tests: 1 Failed: 1)
+  Failed test:  1
+  Non-zero exit status: 1
+Files=1, Tests=1, 18 wallclock secs ( 0.32 usr  0.03 sys +  2.48 cusr  0.47 csys =  3.30 CPU)
+Result: FAIL
